@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.agentscanbuy/agents-can-buy",
+  "title": "Agents Can Buy",
+  "description": "Check whether AI agents can shop on a website, what is missing, and how to fix it.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agentscanbuy.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentscanbuy.com/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://agentscanbuy.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}

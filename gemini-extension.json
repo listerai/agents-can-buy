@@ -1,0 +1,11 @@
+{
+  "name": "agents-can-buy",
+  "version": "1.0.0",
+  "description": "Check whether AI agents can shop on a website, what is missing, and how to fix it.",
+  "mcpServers": {
+    "agents-can-buy": {
+      "httpUrl": "https://agentscanbuy.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
