@@ -1,5 +1,7 @@
 # Agents Can Buy MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-listerai-agents-can-buy-7c82c80d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-listerai-agents-can-buy-7c82c80d)
+
 Check whether AI agents can shop on a website, what is missing, and how to fix it.
 
 - **Address:** `https://agentscanbuy.com/api/mcp`
